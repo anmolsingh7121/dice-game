@@ -1,0 +1,105 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+
+button.dice {
+  display: block;
+  margin: 20px auto;
+  font-family: 'Lobster', cursive;
+  font-size: 2rem;
+  padding: 10px 25px;
+  border-radius: 12px;
+
+  background-color: #4ECCA3;   /* same green */
+  color: #232931;              /* same dark shadow color */
+  border: none;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+
+}
+
+body {
+  background-color: #393E46;
+}
+
+h1 {
+  margin: 30px;
+  font-family: 'Lobster', cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 8rem;
+  color: #4ECCA3;
+}
+
+p {
+  font-size: 2rem;
+  color: #4ECCA3;
+  font-family: 'Indie Flower', cursive;
+}
+
+img {
+  width: 80%;
+}
+
+footer {
+  margin-top: 5%;
+  color: #EEEEEE;
+  text-align: center;
+  font-family: 'Indie Flower', cursive;
+
+}
+
+.scorecard {
+  position: fixed;
+  top: 150px;
+  right: 40px;
+  width: 180px;
+  padding: 15px;
+  background-color: #232931;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.score-box {
+  margin-bottom: 15px;
+}
+
+.score-box h2 {
+  font-family: 'Lobster', cursive;
+  color: #4ECCA3;
+  font-size: 2rem;
+  margin: 5px 0;
+}
+
+.rules-box {
+  position: fixed;
+  top: 150px;
+  left: 40px;
+  width: 260px;
+  padding: 18px;
+
+  background-color: #232931;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.rules-box h2 {
+  font-family: 'Lobster', cursive;
+  color: #4ECCA3;
+  margin-bottom: 10px;
+}
+
+.rules-box ul {
+  padding-left: 18px;
+}
+
+.rules-box li {
+  font-size: 1.1rem;
+  color: #EEEEEE;
+  margin-bottom: 8px;
+  font-family: 'Indie Flower', cursive;
+}

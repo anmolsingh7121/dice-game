@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dicee</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Indie+Flower|Lobster"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="rules-box">
+    <h2>Game Rules</h2>
+    <ul>
+    <li>The player with the bigger dice number wins.</li>
+    <li>The winner gets 1 point.</li>
+    <li>If it is a draw, 1 point is deducted from the player who has more points.</li>
+    </ul>
+    </div>
+    <div class="container">
+      <h1>Roll the dice!</h1>
+
+      <!-- Dice Section -->
+      <div class="dice">
+        <p>Player 1</p>
+        <img class="img1" src="" />
+      </div>
+
+      <div class="dice">
+        <p>Player 2</p>
+        <img class="img2" src="" />
+      </div>
+
+      <!-- Scorecard Section -->
+      <div class="scorecard">
+        <div class="score-box">
+          <p>Player 1</p>
+          <h2 id="score1">0</h2>
+        </div>
+
+        <div class="score-box">
+          <p>Player 2</p>
+          <h2 id="score2">0</h2>
+        </div>
+      </div>
+
+      <!-- Button -->
+      <button onclick="main()" class="dice">
+        Roll Dice
+      </button>
+
+      <!-- Reset Score Button -->
+      <button onclick="resetScore()" class="dice">
+      Reset Score
+      </button>
+    </div>
+
+    <footer>www 🎲 App Brewery 🎲 com</footer>
+
+    <script src="dicee.js"></script>
+  </body>
+</html>
